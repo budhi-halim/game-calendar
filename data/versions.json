@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetId": "release-calendar-30e97090b8a1fe61",
+  "datasetId": "release-calendar-7dfafcb1935c0b7d",
   "games": {
     "hsr": {
       "0": {
@@ -398,10 +398,20 @@
           "official-060c9b83a5a3b782",
           "official-26b7d386d88af457",
           "official-31a00ac5e187f61a",
+          "official-8cfa2dc04cb20e9e",
+          "official-c78b072faf9ba43a",
           "official-c8fba295646c9f1f",
           "official-dd7890f4d1eca72b",
           "official-ecc6c326fa56282e",
           "official-edb7622b71ae39c8"
+        ],
+        "verification": "official",
+        "managedBy": "hunter"
+      },
+      "22": {
+        "label": "3.5",
+        "sources": [
+          "official-8cfa2dc04cb20e9e"
         ],
         "verification": "official",
         "managedBy": "hunter"

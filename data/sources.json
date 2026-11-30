@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datasetId": "release-calendar-30e97090b8a1fe61",
-  "checkedOn": "2026-11-29",
+  "datasetId": "release-calendar-7dfafcb1935c0b7d",
+  "checkedOn": "2026-11-30",
   "sources": {
     "hsr-history": {
       "title": "PC Gamer — Star Rail historical banner archive",
@@ -646,6 +646,16 @@
         }
       ],
       "publishedOn": "2026-11-20"
+    },
+    "official-c78b072faf9ba43a": {
+      "title": "ZTALK | Behind the Design of Sunbringer",
+      "url": "https://zenless.hoyoverse.com/en-us/news/167508",
+      "kind": "official"
+    },
+    "official-8cfa2dc04cb20e9e": {
+      "title": "Zenless Zone Zero Version 3.4 Highlights Recap",
+      "url": "https://zenless.hoyoverse.com/en-us/news/167509",
+      "kind": "official"
     }
   },
   "coverage": {
@@ -661,7 +671,7 @@
   ],
   "collectionMethod": "official-feeds",
   "lastHunt": {
-    "checkedOn": "2026-11-29",
+    "checkedOn": "2026-11-30",
     "scope": [
       "hsr",
       "zzz",
@@ -702,9 +712,9 @@
         "listingUnchangedSince": "2026-11-28"
       },
       "zzz": {
-        "articlesRead": 36,
-        "observations": 9,
-        "datedObservations": 0,
+        "articlesRead": 39,
+        "observations": 17,
+        "datedObservations": 3,
         "missingPublicationDates": 36,
         "discovery": {
           "pagesRead": 4,
@@ -731,10 +741,6 @@
           "categories": [],
           "discoveredURLs": [
             "https://zenless.hoyoverse.com/en-us/news/123483",
-            "https://zenless.hoyoverse.com/en-us/news/167085",
-            "https://zenless.hoyoverse.com/en-us/news/167086",
-            "https://zenless.hoyoverse.com/en-us/news/167087",
-            "https://zenless.hoyoverse.com/en-us/news/167088",
             "https://zenless.hoyoverse.com/en-us/news/167156",
             "https://zenless.hoyoverse.com/en-us/news/167157",
             "https://zenless.hoyoverse.com/en-us/news/167249",
@@ -765,16 +771,56 @@
             "https://zenless.hoyoverse.com/en-us/news/167460",
             "https://zenless.hoyoverse.com/en-us/news/167471",
             "https://zenless.hoyoverse.com/en-us/news/167472",
-            "https://zenless.hoyoverse.com/en-us/news/167495"
+            "https://zenless.hoyoverse.com/en-us/news/167495",
+            "https://zenless.hoyoverse.com/en-us/news/167496",
+            "https://zenless.hoyoverse.com/en-us/news/167499",
+            "https://zenless.hoyoverse.com/en-us/news/167508",
+            "https://zenless.hoyoverse.com/en-us/news/167509"
           ],
           "anchorURLsSeen": [],
           "checkpointReached": false,
           "coverage": "bounded-unverified",
           "initialPageBudget": 4,
           "maximumPageBudget": 4,
-          "additionalKnownArticles": 0
+          "additionalKnownArticles": 0,
+          "pressFallback": {
+            "attempted": true,
+            "url": "https://www.hoyoverse.com/en-us/news",
+            "status": "collected",
+            "articlesRead": 3,
+            "datedObservations": 3,
+            "diagnostic": null,
+            "discovery": {
+              "pagesRead": 1,
+              "recordsDiscovered": 7,
+              "endReason": "no-more-control-or-scroll-results",
+              "passes": [
+                {
+                  "pass": 1,
+                  "distinctRecords": 7
+                }
+              ],
+              "categories": [],
+              "discoveredURLs": [
+                "https://www.hoyoverse.com/en-us/news/165951",
+                "https://www.hoyoverse.com/en-us/news/166386",
+                "https://www.hoyoverse.com/en-us/news/166390",
+                "https://www.hoyoverse.com/en-us/news/166759",
+                "https://www.hoyoverse.com/en-us/news/167180",
+                "https://www.hoyoverse.com/en-us/news/167259",
+                "https://www.hoyoverse.com/en-us/news/167445"
+              ],
+              "anchorURLsSeen": [],
+              "checkpointReached": false,
+              "coverage": "bounded-unverified",
+              "initialPageBudget": 2,
+              "maximumPageBudget": 2,
+              "additionalKnownArticles": 0,
+              "matchingTitleRecords": 3
+            }
+          }
         },
-        "listingUnchangedSince": "2026-11-29"
+        "listingUnchangedSince": "2026-11-30"
       },
       "endfield": {
         "articlesRead": 10,
