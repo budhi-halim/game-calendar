@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetId": "release-calendar-7dfafcb1935c0b7d",
+  "datasetId": "release-calendar-05883fcdf8c39997",
   "games": {
     "hsr": [
       {
@@ -310,6 +310,16 @@
           "official-7c7721afc083c42e"
         ],
         "managedBy": "hunter"
+      },
+      {
+        "sequence": 32,
+        "date": "2026-12-23",
+        "status": "confirmed",
+        "verification": "official",
+        "sources": [
+          "official-8ad72903b10fb9a3"
+        ],
+        "managedBy": "hunter"
       }
     ],
     "zzz": [
@@ -528,7 +538,8 @@
         "status": "confirmed",
         "verification": "official",
         "sources": [
-          "official-060c9b83a5a3b782"
+          "official-060c9b83a5a3b782",
+          "official-b6725a314319a744"
         ],
         "managedBy": "hunter",
         "announcedOn": "2026-11-20"
