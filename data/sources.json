@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "datasetId": "release-calendar-05883fcdf8c39997",
-  "checkedOn": "2026-12-23",
+  "checkedOn": "2026-12-24",
   "sources": {
     "hsr-history": {
       "title": "PC Gamer — Star Rail historical banner archive",
@@ -792,7 +792,7 @@
   ],
   "collectionMethod": "official-feeds",
   "lastHunt": {
-    "checkedOn": "2026-12-23",
+    "checkedOn": "2026-12-24",
     "scope": [
       "hsr",
       "zzz",
@@ -801,10 +801,10 @@
     "pendingNames": 1,
     "games": {
       "hsr": {
-        "articlesRead": 6,
-        "observations": 6,
-        "datedObservations": 2,
-        "missingPublicationDates": 6,
+        "articlesRead": 5,
+        "observations": 3,
+        "datedObservations": 1,
+        "missingPublicationDates": 5,
         "discovery": {
           "pagesRead": 1,
           "recordsDiscovered": 5,
@@ -823,24 +823,26 @@
             "https://hsr.hoyoverse.com/en-us/news/168352",
             "https://hsr.hoyoverse.com/en-us/news/168353"
           ],
-          "anchorURLsSeen": [],
-          "checkpointReached": false,
-          "coverage": "bounded-unverified",
+          "anchorURLsSeen": [
+            "https://hsr.hoyoverse.com/en-us/news/168353"
+          ],
+          "checkpointReached": true,
+          "coverage": "current-anchor-overlap",
           "initialPageBudget": 4,
           "maximumPageBudget": 12,
-          "additionalKnownArticles": 1
+          "additionalKnownArticles": 0
         },
         "listingUnchangedSince": "2026-12-23"
       },
       "zzz": {
         "articlesRead": 39,
-        "observations": 23,
+        "observations": 21,
         "datedObservations": 3,
         "missingPublicationDates": 37,
         "discovery": {
           "pagesRead": 4,
           "recordsDiscovered": 36,
-          "endReason": "configured-page-limit",
+          "endReason": "anchor-overlap",
           "passes": [
             {
               "pass": 1,
@@ -862,8 +864,6 @@
           "categories": [],
           "discoveredURLs": [
             "https://zenless.hoyoverse.com/en-us/news/123483",
-            "https://zenless.hoyoverse.com/en-us/news/167503",
-            "https://zenless.hoyoverse.com/en-us/news/167504",
             "https://zenless.hoyoverse.com/en-us/news/167505",
             "https://zenless.hoyoverse.com/en-us/news/167506",
             "https://zenless.hoyoverse.com/en-us/news/167507",
@@ -896,13 +896,17 @@
             "https://zenless.hoyoverse.com/en-us/news/168282",
             "https://zenless.hoyoverse.com/en-us/news/168413",
             "https://zenless.hoyoverse.com/en-us/news/168414",
-            "https://zenless.hoyoverse.com/en-us/news/168415"
+            "https://zenless.hoyoverse.com/en-us/news/168415",
+            "https://zenless.hoyoverse.com/en-us/news/168465",
+            "https://zenless.hoyoverse.com/en-us/news/168466"
           ],
-          "anchorURLsSeen": [],
-          "checkpointReached": false,
-          "coverage": "bounded-unverified",
+          "anchorURLsSeen": [
+            "https://zenless.hoyoverse.com/en-us/news/167559"
+          ],
+          "checkpointReached": true,
+          "coverage": "current-anchor-overlap",
           "initialPageBudget": 4,
-          "maximumPageBudget": 4,
+          "maximumPageBudget": 12,
           "additionalKnownArticles": 1,
           "pressFallback": {
             "attempted": true,
@@ -941,7 +945,7 @@
             }
           }
         },
-        "listingUnchangedSince": "2026-12-23"
+        "listingUnchangedSince": "2026-12-24"
       },
       "endfield": {
         "articlesRead": 11,
