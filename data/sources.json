@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datasetId": "release-calendar-05883fcdf8c39997",
-  "checkedOn": "2026-12-25",
+  "datasetId": "release-calendar-edf3e29523d52a94",
+  "checkedOn": "2026-12-26",
   "sources": {
     "hsr-history": {
       "title": "PC Gamer — Star Rail historical banner archive",
@@ -777,6 +777,16 @@
       "title": "Version 4.8 Trailer: \"Traveler from the Film Reel\" | Honkai: Star Rail",
       "url": "https://hsr.hoyoverse.com/en-us/news/167671",
       "kind": "official"
+    },
+    "official-a75e6db7f3fa3e65": {
+      "title": "The Finality of the Day | Video Archive Sharing",
+      "url": "https://zenless.hoyoverse.com/en-us/news/168479",
+      "kind": "official"
+    },
+    "official-31ad3c9707bd4295": {
+      "title": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program Announcement",
+      "url": "https://zenless.hoyoverse.com/en-us/news/168478",
+      "kind": "official"
     }
   },
   "coverage": {
@@ -792,7 +802,7 @@
   ],
   "collectionMethod": "official-feeds",
   "lastHunt": {
-    "checkedOn": "2026-12-25",
+    "checkedOn": "2026-12-26",
     "scope": [
       "hsr",
       "zzz",
@@ -864,8 +874,6 @@
           "categories": [],
           "discoveredURLs": [
             "https://zenless.hoyoverse.com/en-us/news/123483",
-            "https://zenless.hoyoverse.com/en-us/news/167507",
-            "https://zenless.hoyoverse.com/en-us/news/167527",
             "https://zenless.hoyoverse.com/en-us/news/167529",
             "https://zenless.hoyoverse.com/en-us/news/167530",
             "https://zenless.hoyoverse.com/en-us/news/167531",
@@ -898,7 +906,9 @@
             "https://zenless.hoyoverse.com/en-us/news/168465",
             "https://zenless.hoyoverse.com/en-us/news/168466",
             "https://zenless.hoyoverse.com/en-us/news/168476",
-            "https://zenless.hoyoverse.com/en-us/news/168477"
+            "https://zenless.hoyoverse.com/en-us/news/168477",
+            "https://zenless.hoyoverse.com/en-us/news/168478",
+            "https://zenless.hoyoverse.com/en-us/news/168479"
           ],
           "anchorURLsSeen": [
             "https://zenless.hoyoverse.com/en-us/news/167559"
@@ -945,7 +955,7 @@
             }
           }
         },
-        "listingUnchangedSince": "2026-12-25"
+        "listingUnchangedSince": "2026-12-26"
       },
       "endfield": {
         "articlesRead": 11,
@@ -968,10 +978,10 @@
             "https://endfield.gryphline.com/en-us/news/0740",
             "https://endfield.gryphline.com/en-us/news/1318",
             "https://endfield.gryphline.com/en-us/news/2659",
+            "https://endfield.gryphline.com/en-us/news/4475",
             "https://endfield.gryphline.com/en-us/news/4485",
             "https://endfield.gryphline.com/en-us/news/5204",
             "https://endfield.gryphline.com/en-us/news/5290",
-            "https://endfield.gryphline.com/en-us/news/6177",
             "https://endfield.gryphline.com/en-us/news/7011",
             "https://endfield.gryphline.com/en-us/news/8992"
           ],
@@ -985,7 +995,7 @@
           "maximumPageBudget": 12,
           "additionalKnownArticles": 1
         },
-        "listingUnchangedSince": "2026-12-23"
+        "listingUnchangedSince": "2026-12-26"
       }
     }
   }
