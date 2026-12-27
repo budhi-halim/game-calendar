@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "datasetId": "release-calendar-edf3e29523d52a94",
-  "checkedOn": "2026-12-27",
+  "checkedOn": "2026-12-28",
   "sources": {
     "hsr-history": {
       "title": "PC Gamer — Star Rail historical banner archive",
@@ -802,7 +802,7 @@
   ],
   "collectionMethod": "official-feeds",
   "lastHunt": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "scope": [
       "hsr",
       "zzz",
@@ -846,7 +846,7 @@
       },
       "zzz": {
         "articlesRead": 39,
-        "observations": 19,
+        "observations": 18,
         "datedObservations": 3,
         "missingPublicationDates": 37,
         "discovery": {
@@ -875,7 +875,6 @@
           "discoveredURLs": [
             "https://zenless.hoyoverse.com/en-us/news/123483",
             "https://zenless.hoyoverse.com/en-us/news/167530",
-            "https://zenless.hoyoverse.com/en-us/news/167531",
             "https://zenless.hoyoverse.com/en-us/news/167532",
             "https://zenless.hoyoverse.com/en-us/news/167533",
             "https://zenless.hoyoverse.com/en-us/news/167534",
@@ -908,7 +907,8 @@
             "https://zenless.hoyoverse.com/en-us/news/168477",
             "https://zenless.hoyoverse.com/en-us/news/168478",
             "https://zenless.hoyoverse.com/en-us/news/168479",
-            "https://zenless.hoyoverse.com/en-us/news/168489"
+            "https://zenless.hoyoverse.com/en-us/news/168489",
+            "https://zenless.hoyoverse.com/en-us/news/168490"
           ],
           "anchorURLsSeen": [
             "https://zenless.hoyoverse.com/en-us/news/167559"
@@ -955,7 +955,7 @@
             }
           }
         },
-        "listingUnchangedSince": "2026-12-27"
+        "listingUnchangedSince": "2026-12-28"
       },
       "endfield": {
         "articlesRead": 11,
