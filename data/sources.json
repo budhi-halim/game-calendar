@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "datasetId": "release-calendar-edf3e29523d52a94",
-  "checkedOn": "2026-12-29",
+  "checkedOn": "2026-12-30",
   "sources": {
     "hsr-history": {
       "title": "PC Gamer — Star Rail historical banner archive",
@@ -802,7 +802,7 @@
   ],
   "collectionMethod": "official-feeds",
   "lastHunt": {
-    "checkedOn": "2026-12-29",
+    "checkedOn": "2026-12-30",
     "scope": [
       "hsr",
       "zzz",
@@ -846,7 +846,7 @@
       },
       "zzz": {
         "articlesRead": 39,
-        "observations": 16,
+        "observations": 15,
         "datedObservations": 3,
         "missingPublicationDates": 37,
         "discovery": {
@@ -875,7 +875,6 @@
           "discoveredURLs": [
             "https://zenless.hoyoverse.com/en-us/news/123483",
             "https://zenless.hoyoverse.com/en-us/news/167530",
-            "https://zenless.hoyoverse.com/en-us/news/167534",
             "https://zenless.hoyoverse.com/en-us/news/167535",
             "https://zenless.hoyoverse.com/en-us/news/167536",
             "https://zenless.hoyoverse.com/en-us/news/167537",
@@ -908,7 +907,8 @@
             "https://zenless.hoyoverse.com/en-us/news/168489",
             "https://zenless.hoyoverse.com/en-us/news/168490",
             "https://zenless.hoyoverse.com/en-us/news/168491",
-            "https://zenless.hoyoverse.com/en-us/news/168514"
+            "https://zenless.hoyoverse.com/en-us/news/168514",
+            "https://zenless.hoyoverse.com/en-us/news/168515"
           ],
           "anchorURLsSeen": [
             "https://zenless.hoyoverse.com/en-us/news/167559"
@@ -955,7 +955,7 @@
             }
           }
         },
-        "listingUnchangedSince": "2026-12-29"
+        "listingUnchangedSince": "2026-12-30"
       },
       "endfield": {
         "articlesRead": 11,
@@ -980,9 +980,9 @@
             "https://endfield.gryphline.com/en-us/news/2659",
             "https://endfield.gryphline.com/en-us/news/4475",
             "https://endfield.gryphline.com/en-us/news/4485",
-            "https://endfield.gryphline.com/en-us/news/5204",
             "https://endfield.gryphline.com/en-us/news/5290",
             "https://endfield.gryphline.com/en-us/news/7011",
+            "https://endfield.gryphline.com/en-us/news/8984",
             "https://endfield.gryphline.com/en-us/news/8992"
           ],
           "anchorURLsSeen": [
@@ -995,7 +995,7 @@
           "maximumPageBudget": 12,
           "additionalKnownArticles": 1
         },
-        "listingUnchangedSince": "2026-12-26"
+        "listingUnchangedSince": "2026-12-30"
       }
     }
   }
