@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetId": "release-calendar-921db98bacc7dd14",
+  "datasetId": "release-calendar-8894446c790b6467",
   "games": {
     "hsr": [
       {
@@ -543,6 +543,17 @@
         ],
         "managedBy": "hunter",
         "announcedOn": "2026-11-20"
+      },
+      {
+        "sequence": 22,
+        "date": "2027-01-13",
+        "status": "confirmed",
+        "verification": "official",
+        "sources": [
+          "official-3196d231bf300df8"
+        ],
+        "managedBy": "hunter",
+        "announcedOn": "2026-12-30"
       }
     ],
     "endfield": [

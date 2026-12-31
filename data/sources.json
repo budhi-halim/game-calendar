@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datasetId": "release-calendar-921db98bacc7dd14",
-  "checkedOn": "2026-12-31",
+  "datasetId": "release-calendar-8894446c790b6467",
+  "checkedOn": "2027-01-01",
   "sources": {
     "hsr-history": {
       "title": "PC Gamer — Star Rail historical banner archive",
@@ -792,6 +792,26 @@
       "title": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program | Intel Report",
       "url": "https://zenless.hoyoverse.com/en-us/news/168547",
       "kind": "official"
+    },
+    "official-3196d231bf300df8": {
+      "title": "Zenless Zone Zero Version 3.5 \"In Our Times\" Launches January 13: Double the Festivities with the Roscaelifer Anniversary and Gilded Carrot Day",
+      "url": "https://www.hoyoverse.com/en-us/news/168603",
+      "kind": "official",
+      "releaseDateEvidence": [
+        {
+          "date": "2027-01-13",
+          "kind": "explicit-release-statement",
+          "yearSource": "article-publication-date",
+          "publicationReference": "2026-12-30"
+        },
+        {
+          "date": "2027-01-13",
+          "kind": "explicit-release-statement",
+          "yearSource": "explicit-date",
+          "publicationReference": null
+        }
+      ],
+      "publishedOn": "2026-12-30"
     }
   },
   "coverage": {
@@ -807,7 +827,7 @@
   ],
   "collectionMethod": "official-feeds",
   "lastHunt": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "scope": [
       "hsr",
       "zzz",
@@ -850,9 +870,9 @@
         "listingUnchangedSince": "2026-12-23"
       },
       "zzz": {
-        "articlesRead": 48,
-        "observations": 20,
-        "datedObservations": 3,
+        "articlesRead": 49,
+        "observations": 21,
+        "datedObservations": 4,
         "missingPublicationDates": 46,
         "discovery": {
           "pagesRead": 5,
@@ -884,7 +904,6 @@
           "discoveredURLs": [
             "https://zenless.hoyoverse.com/en-us/news/123483",
             "https://zenless.hoyoverse.com/en-us/news/167530",
-            "https://zenless.hoyoverse.com/en-us/news/167531",
             "https://zenless.hoyoverse.com/en-us/news/167532",
             "https://zenless.hoyoverse.com/en-us/news/167533",
             "https://zenless.hoyoverse.com/en-us/news/167534",
@@ -926,7 +945,8 @@
             "https://zenless.hoyoverse.com/en-us/news/168539",
             "https://zenless.hoyoverse.com/en-us/news/168540",
             "https://zenless.hoyoverse.com/en-us/news/168547",
-            "https://zenless.hoyoverse.com/en-us/news/168548"
+            "https://zenless.hoyoverse.com/en-us/news/168548",
+            "https://zenless.hoyoverse.com/en-us/news/168567"
           ],
           "anchorURLsSeen": [
             "https://zenless.hoyoverse.com/en-us/news/167559"
@@ -940,8 +960,8 @@
             "attempted": true,
             "url": "https://www.hoyoverse.com/en-us/news",
             "status": "collected",
-            "articlesRead": 2,
-            "datedObservations": 2,
+            "articlesRead": 3,
+            "datedObservations": 3,
             "diagnostic": null,
             "discovery": {
               "pagesRead": 1,
@@ -955,13 +975,13 @@
               ],
               "categories": [],
               "discoveredURLs": [
-                "https://www.hoyoverse.com/en-us/news/166390",
                 "https://www.hoyoverse.com/en-us/news/166759",
                 "https://www.hoyoverse.com/en-us/news/167180",
                 "https://www.hoyoverse.com/en-us/news/167259",
                 "https://www.hoyoverse.com/en-us/news/167445",
                 "https://www.hoyoverse.com/en-us/news/168375",
-                "https://www.hoyoverse.com/en-us/news/168416"
+                "https://www.hoyoverse.com/en-us/news/168416",
+                "https://www.hoyoverse.com/en-us/news/168603"
               ],
               "anchorURLsSeen": [],
               "checkpointReached": false,
@@ -969,11 +989,11 @@
               "initialPageBudget": 2,
               "maximumPageBudget": 2,
               "additionalKnownArticles": 0,
-              "matchingTitleRecords": 2
+              "matchingTitleRecords": 3
             }
           }
         },
-        "listingUnchangedSince": "2026-12-31"
+        "listingUnchangedSince": "2027-01-01"
       },
       "endfield": {
         "articlesRead": 11,
