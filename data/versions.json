@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetId": "release-calendar-edf3e29523d52a94",
+  "datasetId": "release-calendar-921db98bacc7dd14",
   "games": {
     "hsr": {
       "0": {
@@ -441,7 +441,8 @@
         "label": "3.5",
         "sources": [
           "official-31ad3c9707bd4295",
-          "official-8cfa2dc04cb20e9e"
+          "official-8cfa2dc04cb20e9e",
+          "official-f4d619475e3050d4"
         ],
         "verification": "official",
         "managedBy": "hunter"
