@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datasetId": "release-calendar-8894446c790b6467",
-  "checkedOn": "2027-01-01",
+  "datasetId": "release-calendar-ddc3db1e1694dc8d",
+  "checkedOn": "2027-01-02",
   "sources": {
     "hsr-history": {
       "title": "PC Gamer — Star Rail historical banner archive",
@@ -812,6 +812,11 @@
         }
       ],
       "publishedOn": "2026-12-30"
+    },
+    "official-5b593c4ace880c35": {
+      "title": "The Finality of the Day | Version 3.4 Content Preview (Phase II)",
+      "url": "https://zenless.hoyoverse.com/en-us/news/168584",
+      "kind": "official"
     }
   },
   "coverage": {
@@ -827,7 +832,7 @@
   ],
   "collectionMethod": "official-feeds",
   "lastHunt": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "scope": [
       "hsr",
       "zzz",
@@ -870,14 +875,14 @@
         "listingUnchangedSince": "2026-12-23"
       },
       "zzz": {
-        "articlesRead": 49,
-        "observations": 21,
-        "datedObservations": 4,
-        "missingPublicationDates": 46,
+        "articlesRead": 36,
+        "observations": 7,
+        "datedObservations": 0,
+        "missingPublicationDates": 36,
         "discovery": {
-          "pagesRead": 5,
-          "recordsDiscovered": 45,
-          "endReason": "anchor-overlap",
+          "pagesRead": 4,
+          "recordsDiscovered": 36,
+          "endReason": "configured-page-limit",
           "passes": [
             {
               "pass": 1,
@@ -894,28 +899,11 @@
             {
               "pass": 4,
               "distinctRecords": 36
-            },
-            {
-              "pass": 5,
-              "distinctRecords": 45
             }
           ],
           "categories": [],
           "discoveredURLs": [
             "https://zenless.hoyoverse.com/en-us/news/123483",
-            "https://zenless.hoyoverse.com/en-us/news/167530",
-            "https://zenless.hoyoverse.com/en-us/news/167532",
-            "https://zenless.hoyoverse.com/en-us/news/167533",
-            "https://zenless.hoyoverse.com/en-us/news/167534",
-            "https://zenless.hoyoverse.com/en-us/news/167535",
-            "https://zenless.hoyoverse.com/en-us/news/167536",
-            "https://zenless.hoyoverse.com/en-us/news/167537",
-            "https://zenless.hoyoverse.com/en-us/news/167538",
-            "https://zenless.hoyoverse.com/en-us/news/167559",
-            "https://zenless.hoyoverse.com/en-us/news/167562",
-            "https://zenless.hoyoverse.com/en-us/news/167563",
-            "https://zenless.hoyoverse.com/en-us/news/167564",
-            "https://zenless.hoyoverse.com/en-us/news/167567",
             "https://zenless.hoyoverse.com/en-us/news/167597",
             "https://zenless.hoyoverse.com/en-us/news/167598",
             "https://zenless.hoyoverse.com/en-us/news/167599",
@@ -946,54 +934,20 @@
             "https://zenless.hoyoverse.com/en-us/news/168540",
             "https://zenless.hoyoverse.com/en-us/news/168547",
             "https://zenless.hoyoverse.com/en-us/news/168548",
-            "https://zenless.hoyoverse.com/en-us/news/168567"
+            "https://zenless.hoyoverse.com/en-us/news/168567",
+            "https://zenless.hoyoverse.com/en-us/news/168582",
+            "https://zenless.hoyoverse.com/en-us/news/168583",
+            "https://zenless.hoyoverse.com/en-us/news/168584",
+            "https://zenless.hoyoverse.com/en-us/news/168585"
           ],
-          "anchorURLsSeen": [
-            "https://zenless.hoyoverse.com/en-us/news/167559"
-          ],
-          "checkpointReached": true,
-          "coverage": "current-anchor-overlap",
+          "anchorURLsSeen": [],
+          "checkpointReached": false,
+          "coverage": "bounded-unverified",
           "initialPageBudget": 4,
-          "maximumPageBudget": 12,
-          "additionalKnownArticles": 1,
-          "pressFallback": {
-            "attempted": true,
-            "url": "https://www.hoyoverse.com/en-us/news",
-            "status": "collected",
-            "articlesRead": 3,
-            "datedObservations": 3,
-            "diagnostic": null,
-            "discovery": {
-              "pagesRead": 1,
-              "recordsDiscovered": 7,
-              "endReason": "no-more-control-or-scroll-results",
-              "passes": [
-                {
-                  "pass": 1,
-                  "distinctRecords": 7
-                }
-              ],
-              "categories": [],
-              "discoveredURLs": [
-                "https://www.hoyoverse.com/en-us/news/166759",
-                "https://www.hoyoverse.com/en-us/news/167180",
-                "https://www.hoyoverse.com/en-us/news/167259",
-                "https://www.hoyoverse.com/en-us/news/167445",
-                "https://www.hoyoverse.com/en-us/news/168375",
-                "https://www.hoyoverse.com/en-us/news/168416",
-                "https://www.hoyoverse.com/en-us/news/168603"
-              ],
-              "anchorURLsSeen": [],
-              "checkpointReached": false,
-              "coverage": "bounded-unverified",
-              "initialPageBudget": 2,
-              "maximumPageBudget": 2,
-              "additionalKnownArticles": 0,
-              "matchingTitleRecords": 3
-            }
-          }
+          "maximumPageBudget": 4,
+          "additionalKnownArticles": 0
         },
-        "listingUnchangedSince": "2027-01-01"
+        "listingUnchangedSince": "2027-01-02"
       },
       "endfield": {
         "articlesRead": 11,
